@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 820" role="img" aria-labelledby="title description">
+  <title id="title">Dos orillas bajo las estrellas</title>
+  <desc id="description">Ilustración nocturna de dos siluetas a la distancia, conectadas por una línea cálida de luz.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#34313b"/>
+      <stop offset=".58" stop-color="#51434b"/>
+      <stop offset="1" stop-color="#74645d"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#49414b"/>
+      <stop offset="1" stop-color="#282831"/>
+    </linearGradient>
+    <radialGradient id="moonlight">
+      <stop stop-color="#e9dfcf" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#e9dfcf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="820" fill="url(#sky)"/>
+  <circle cx="420" cy="190" r="205" fill="url(#moonlight)"/>
+  <circle cx="420" cy="190" r="48" fill="#e9dfcf" opacity=".8"/>
+  <circle cx="438" cy="176" r="48" fill="#51434b" opacity=".72"/>
+  <g fill="#f7f1e7" opacity=".72">
+    <circle cx="96" cy="120" r="2"/><circle cx="183" cy="236" r="1.5"/>
+    <circle cx="540" cy="84" r="2"/><circle cx="548" cy="322" r="1.4"/>
+    <circle cx="282" cy="108" r="1.7"/><circle cx="84" cy="350" r="1.3"/>
+    <circle cx="344" cy="310" r="1.1"/><circle cx="500" cy="440" r="1.5"/>
+  </g>
+  <path d="M0 510 Q118 468 226 520 Q324 563 418 504 Q522 447 640 498 V820 H0Z" fill="#39333b"/>
+  <path d="M0 578 Q115 545 228 575 Q320 600 420 566 Q532 527 640 566 V820 H0Z" fill="url(#water)"/>
+  <path d="M0 620 Q102 603 218 626 M418 620 Q526 590 640 608" fill="none" stroke="#b8a995" stroke-opacity=".2" stroke-width="2"/>
+  <path d="M186 561 C272 526 360 526 444 556" fill="none" stroke="#d7b99b" stroke-opacity=".78" stroke-width="2"/>
+  <circle cx="316" cy="538" r="5" fill="#e9dfcf"/>
+  <circle cx="316" cy="538" r="20" fill="#e9dfcf" opacity=".12"/>
+  <g fill="#28252d">
+    <path d="M119 518 Q113 480 126 461 Q139 443 154 461 Q169 482 162 521 L176 540 H106Z"/>
+    <circle cx="141" cy="443" r="13"/>
+    <path d="M485 518 Q477 478 491 457 Q506 437 521 458 Q535 479 528 521 L544 540 H473Z"/>
+    <circle cx="506" cy="440" r="13"/>
+  </g>
+  <path d="M0 0H640V820H0Z" fill="none" stroke="#e9dfcf" stroke-opacity=".15" stroke-width="2"/>
+</svg>

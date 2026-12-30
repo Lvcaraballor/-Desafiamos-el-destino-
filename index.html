@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#34313b">
+  <meta name="description" content="Un libro digital de cartas sobre el amor, la distancia y todo aquello que permanece.">
+  <title>¿Desafiamos el destino? — Un libro de cartas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="night-sky" aria-hidden="true"></div>
+  <main>
+    <section class="cover screen" id="cover" aria-labelledby="book-title">
+      <div class="cover-copy">
+        <p class="eyebrow">Un libro de cartas · escrito para quedarse</p>
+        <h1 id="book-title">¿Desafiamos<br><span>el destino?</span></h1>
+        <p class="cover-description">Una historia íntima sobre dos personas, los kilómetros que las separan y la pequeña esperanza que siempre encuentra el camino de vuelta.</p>
+        <p class="cover-note">Para quien todavía vive en mis recuerdos.</p>
+        <button class="button button-primary" id="begin-reading" type="button">
+          <span>Comenzar nuestra historia</span><span class="button-arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+      <div class="cover-art" aria-label="Ilustración de dos personas bajo un cielo nocturno, unidas por una línea de luz" role="img">
+        <img src="assets/dos-orillas.svg" alt="">
+        <div class="cover-art-caption">
+          <span>dos orillas</span>
+          <span>una misma noche</span>
+        </div>
+        <span class="postmark" aria-hidden="true">DESDE<br>EL RECUERDO</span>
+      </div>
+      <div class="cover-footer"><span>Una historia en cinco cartas</span><span>Desliza la primera página</span></div>
+    </section>
+
+    <section class="reader screen" id="reader" aria-labelledby="letter-heading" hidden>
+      <header class="reader-header">
+        <a class="wordmark" href="#cover" id="back-to-cover" aria-label="Volver a la portada">¿Desafiamos el destino?</a>
+        <div class="reading-status" aria-label="Progreso de lectura">
+          <span class="page-counter" id="page-counter" aria-live="polite">01 / 05</span>
+          <div class="progress-track" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" id="progress-track">
+            <span class="progress-fill" id="progress-fill"></span>
+          </div>
+        </div>
+        <button class="sound-button" id="sound-toggle" type="button" aria-pressed="false" aria-label="Activar música ambiental">
+          <span class="sound-icon" aria-hidden="true">♫</span><span class="sound-label">Música: apagada</span>
+        </button>
+      </header>
+
+      <div class="book-stage" id="book-stage">
+        <div class="book-spine" aria-hidden="true"></div>
+        <article class="letter" id="letter" aria-live="polite" aria-atomic="true">
+          <div class="letter-topline">
+            <span class="letter-number" id="letter-number">Carta I</span>
+            <span class="letter-date" id="letter-date"></span>
+          </div>
+          <div class="letter-content" id="letter-content">
+            <p class="letter-dedication" id="letter-dedication"></p>
+            <h2 id="letter-heading"></h2>
+            <div class="letter-body" id="letter-body"></div>
+            <p class="letter-signoff" id="letter-signoff"></p>
+          </div>
+          <div class="letter-bottomline"><span>guardada entre estas páginas</span><span class="hand-drawn-heart" aria-hidden="true">♡</span></div>
+          <div class="letter-seal" aria-hidden="true">D</div>
+        </article>
+      </div>
+
+      <div class="reader-controls">
+        <button class="button button-quiet" id="previous-letter" type="button" disabled><span aria-hidden="true">←</span> Anterior</button>
+        <p class="swipe-hint" aria-hidden="true">también puedes deslizar para pasar la página</p>
+        <button class="button button-primary" id="next-letter" type="button">Siguiente <span aria-hidden="true">→</span></button>
+      </div>
+      <p class="keyboard-hint">Usa las flechas ← → para recorrer las cartas</p>
+    </section>
+  </main>
+  <div class="live-message visually-hidden" id="live-message" aria-live="polite"></div>
+</body>
+</html>
